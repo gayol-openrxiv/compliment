@@ -17,7 +17,8 @@ compliment_adjectives <- c(
   "remarkable",
   "thoughtful",
   "witty",
-  "wonderful"
+  "wonderful",
+  "organized"
 )
 
 #' Traits used to build compliments
@@ -46,7 +47,11 @@ backhanded_adjectives <- c(
   "brave for trying",
   "surprisingly tolerable",
   "almost impressive",
-  "not the worst"
+  "not the worst",
+  "a solid 'B' effort",
+  "resourceful with what you've got",
+  "unexpectedly punctual",
+  "better than your reputation suggests"
 )
 
 #' Backhanded templates used to build backhanded compliments
@@ -54,14 +59,15 @@ backhanded_adjectives <- c(
 #' @keywords internal
 #' @noRd
 backhanded_templates <- c(
-  "You look great today -- I almost didn't recognize you.",
+  "You look great today, I almost didn't recognize you.",
   "You're proof that anyone can improve, eventually.",
   "You have the kind of face that really grows on people.",
   "You always say exactly what's on your mind, and that's a choice.",
   "You're at the top of the bell curve.",
   "I didn't expect much, and you delivered.",
   "You bring everyone so much joy... when you leave the room.",
-  "You're surprisingly articulate for you."
+  "You're surprisingly articulate for you.",
+  "You've really grown on me, like a fungus, but a friendly one."
 )
 
 #' Generate a random compliment

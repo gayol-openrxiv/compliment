@@ -43,3 +43,7 @@ A backhanded compliment addressed to Olaya:
 ```{r}
 compliment("Olaya", mood = "stab")
 ```
+
+## Web app
+
+Try it without installing R: <https://olayafg.shinyapps.io/compliment-generator/> (source in `standalone-app/`).

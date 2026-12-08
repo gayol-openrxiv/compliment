@@ -1,0 +1,11 @@
+name: compliment-generator
+title:
+username: olayafg
+account: olayafg
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18606766
+appGuid:
+bundleId: 12917751
+url: https://olayafg.shinyapps.io/compliment-generator/
+version: 1

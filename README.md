@@ -4,6 +4,7 @@ Generate a random compliment
 - [Compliment](#compliment)
   - [Installation](#installation)
   - [Usage](#usage)
+  - [Web app](#web-app)
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
@@ -39,7 +40,7 @@ library(compliment)
 compliment("Olaya")
 ```
 
-    ## [1] "Olaya, you are truly thoughtful!"
+    ## [1] "Olaya, your work ethic is unmatched."
 
 A backhanded compliment addressed to Olaya:
 
@@ -47,4 +48,10 @@ A backhanded compliment addressed to Olaya:
 compliment("Olaya", mood = "stab")
 ```
 
-    ## [1] "Olaya, you bring everyone so much joy... when you leave the room."
+    ## [1] "Olaya, you look great today -- I almost didn't recognize you."
+
+## Web app
+
+Try it without installing R:
+<https://olayafg.shinyapps.io/compliment-generator/> (source in
+`standalone-app/`).
