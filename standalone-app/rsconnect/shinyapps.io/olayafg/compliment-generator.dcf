@@ -6,6 +6,6 @@ server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 18606766
 appGuid:
-bundleId: 12917751
+bundleId: 12917771
 url: https://olayafg.shinyapps.io/compliment-generator/
 version: 1

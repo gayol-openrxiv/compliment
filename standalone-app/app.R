@@ -1,5 +1,5 @@
 library(shiny)
-source("compliment.R", local = TRUE)
+library(compliment)
 
 ui <- fluidPage(
   tags$head(
