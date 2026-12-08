@@ -40,7 +40,7 @@ library(compliment)
 compliment("Olaya")
 ```
 
-    ## [1] "Olaya, your work ethic is unmatched."
+    ## [1] "Olaya, your kindness is unmatched."
 
 A backhanded compliment addressed to Olaya:
 
@@ -48,7 +48,7 @@ A backhanded compliment addressed to Olaya:
 compliment("Olaya", mood = "stab")
 ```
 
-    ## [1] "Olaya, you look great today -- I almost didn't recognize you."
+    ## [1] "Olaya, you've really grown on me, like a fungus, but a friendly one."
 
 ## Web app
 
